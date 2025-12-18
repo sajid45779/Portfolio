@@ -1,0 +1,56 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav{
+    background-color: red;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.logo , ul, li, a, .start {
+    color: white;
+}
+
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+
+.body {
+    position: relative;
+
+}
+
+
+.img {
+    display: flex;
+    width: 30px;
+    height: 30px;
+    justify-content: center;
+    position: absolute;
+}
+
+.img img {
+    width: 100%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    
+}
+
